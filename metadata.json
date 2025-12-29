@@ -1,0 +1,9 @@
+
+{
+  "name": "Kamat Logistics & Relocation Manager",
+  "description": "Professional logistics management system hosted on Vercel with WhatsApp integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
